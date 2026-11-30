@@ -890,6 +890,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | November 27, 2026 | [3946](https://leetcode.com/problems/maximum-number-of-items-from-sale-i) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3946) | 🟡 Medium |
 | November 28, 2026 | [3947](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3947) | 🟡 Medium |
 | November 29, 2026 | [2076](https://leetcode.com/problems/process-restricted-friend-requests) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2076) | 🔴 Hard |
+| November 30, 2026 | [1357](https://leetcode.com/problems/apply-discount-every-n-orders) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1357) | 🟡 Medium |
 
 # Join our discussion!
 
