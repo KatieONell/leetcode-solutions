@@ -893,6 +893,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | November 30, 2026 | [1357](https://leetcode.com/problems/apply-discount-every-n-orders) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1357) | 🟡 Medium |
 | December 1, 2026 | [1201](https://leetcode.com/problems/ugly-number-iii) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1201) | 🟡 Medium |
 | December 2, 2026 | [1202](https://leetcode.com/problems/smallest-string-with-swaps) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1202) | 🟡 Medium |
+| December 3, 2026 | [1203](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1203) | 🔴 Hard |
 
 # Join our discussion!
 
