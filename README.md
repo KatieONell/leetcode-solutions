@@ -898,6 +898,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | December 5, 2026 | [3561](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3561) | 🟡 Medium |
 | December 6, 2026 | [2097](https://leetcode.com/problems/valid-arrangement-of-pairs) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2097) | 🔴 Hard |
 | December 7, 2026 | [2086](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2086) | 🟡 Medium |
+| December 8, 2026 | [2256](https://leetcode.com/problems/minimum-average-difference) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2256) | 🟡 Medium |
 
 # Join our discussion!
 
