@@ -900,6 +900,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | December 7, 2026 | [2086](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2086) | 🟡 Medium |
 | December 8, 2026 | [2256](https://leetcode.com/problems/minimum-average-difference) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2256) | 🟡 Medium |
 | December 9, 2026 | [2301](https://leetcode.com/problems/match-substring-after-replacement) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2301) | 🔴 Hard |
+| December 10, 2026 | [2295](https://leetcode.com/problems/replace-elements-in-an-array) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2295) | 🟡 Medium |
 
 # Join our discussion!
 
