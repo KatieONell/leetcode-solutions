@@ -905,6 +905,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | December 12, 2026 | [3732](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3732) | 🟡 Medium |
 | December 13, 2026 | [1844](https://leetcode.com/problems/replace-all-digits-with-characters) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1844) | 🟢 Easy |
 | December 14, 2026 | [2088](https://leetcode.com/problems/count-fertile-pyramids-in-a-land) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2088) | 🔴 Hard |
+| December 15, 2026 | [1992](https://leetcode.com/problems/find-all-groups-of-farmland) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1992) | 🟡 Medium |
 
 # Join our discussion!
 
