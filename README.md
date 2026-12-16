@@ -906,6 +906,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | December 13, 2026 | [1844](https://leetcode.com/problems/replace-all-digits-with-characters) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1844) | 🟢 Easy |
 | December 14, 2026 | [2088](https://leetcode.com/problems/count-fertile-pyramids-in-a-land) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2088) | 🔴 Hard |
 | December 15, 2026 | [1992](https://leetcode.com/problems/find-all-groups-of-farmland) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1992) | 🟡 Medium |
+| December 16, 2026 | [3738](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3738) | 🟡 Medium |
 
 # Join our discussion!
 
