@@ -910,6 +910,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | December 17, 2026 | [3872](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3872) | 🟡 Medium |
 | December 18, 2026 | [3500](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3500) | 🔴 Hard |
 | December 19, 2026 | [1961](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1961) | 🟢 Easy |
+| December 20, 2026 | [2104](https://leetcode.com/problems/sum-of-subarray-ranges) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2104) | 🟡 Medium |
 
 # Join our discussion!
 
