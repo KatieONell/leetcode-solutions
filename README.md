@@ -916,6 +916,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | December 23, 2026 | [2262](https://leetcode.com/problems/total-appeal-of-a-string) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2262) | 🔴 Hard |
 | December 24, 2026 | [319](https://leetcode.com/problems/bulb-switcher) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/319) | 🟡 Medium |
 | December 25, 2026 | [672](https://leetcode.com/problems/bulb-switcher-ii) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/672) | 🟡 Medium |
+| December 26, 2026 | [3842](https://leetcode.com/problems/toggle-light-bulbs) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3842) | 🟢 Easy |
 
 # Join our discussion!
 
