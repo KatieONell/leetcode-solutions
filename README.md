@@ -917,6 +917,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | December 24, 2026 | [319](https://leetcode.com/problems/bulb-switcher) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/319) | 🟡 Medium |
 | December 25, 2026 | [672](https://leetcode.com/problems/bulb-switcher-ii) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/672) | 🟡 Medium |
 | December 26, 2026 | [3842](https://leetcode.com/problems/toggle-light-bulbs) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3842) | 🟢 Easy |
+| December 27, 2026 | [3894](https://leetcode.com/problems/traffic-signal-color) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3894) | 🟢 Easy |
 
 # Join our discussion!
 
