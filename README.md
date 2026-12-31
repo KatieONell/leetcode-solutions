@@ -921,6 +921,7 @@ Each day (ideally) we'll attempt the daily [leetcode](https://leetcode.com) prob
 | December 28, 2026 | [3964](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3964) | 🟡 Medium |
 | December 29, 2026 | [3530](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/3530) | 🔴 Hard |
 | December 30, 2026 | [2053](https://leetcode.com/problems/kth-distinct-string-in-an-array) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/2053) | 🟢 Easy |
+| December 31, 2026 | [1791](https://leetcode.com/problems/find-center-of-star-graph) | [Click here](https://github.com/ContextLab/leetcode-solutions/tree/main/problems/1791) | 🟢 Easy |
 
 # Join our discussion!
 
